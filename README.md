@@ -29,7 +29,7 @@ building data tools and AI-verification research around the day job.
 
 - **도매시장 · 농업 데이터** — 8년치 정산 자료 파이프라인 · [거래 흐름 지도](https://songt-50.github.io/wholesale-dashboard/) · [농가 경영진단](https://songt-50.github.io/agr-dashboard/)
 - **연구 · 논문** — AI 판단을 얼마나 믿을 수 있나 · arXiv [2603.12123](https://arxiv.org/abs/2603.12123) · [2603.16244](https://arxiv.org/abs/2603.16244) · [2603.21454](https://arxiv.org/abs/2603.21454) · [2610.01471](https://arxiv.org/abs/2610.01471) · [Google Scholar](https://scholar.google.com/citations?user=RBMnEEwAAAAJ&hl=ko)
-- **오픈소스 보안** — CVE 15건 신고 · `brotli` / `snappy` / `protobuf-c` / `jansson` PR 4건(3건 열려 있음)
+- **오픈소스 보안** — CVE 15건 신고 · `brotli` / `snappy` / `protobuf-c` / `jansson` PR 4건(`protobuf-c` 1건 병합, 2건 열려 있음, 1건 닫힘)
 - **콘텐츠 · 삽질코딩** — 직접 만들어 보고 써본 것만, 과장 없이
 
 ---
